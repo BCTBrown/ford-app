@@ -1,0 +1,8 @@
+{
+  "name": "Ford App",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular",
+  "id": "5f22fa3a"
+}

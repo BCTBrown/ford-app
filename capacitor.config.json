@@ -1,0 +1,6 @@
+{
+	"appId": "io.ionic.starter",
+	"appName": "Ford App",
+	"webDir": "www",
+	"bundledWebRuntime": false
+}
